@@ -12,7 +12,7 @@
 
 -- There is also syncbacking support, so we can edit our code on the web and vice versa!
 -- Now, if you're on windows this might be different to you, but git cli is generally simmilar,
--- so let's see it in action! :D 
+-- so let's see it in action! :D
 
 return function()
 	print("Hello, world!")
