@@ -24,6 +24,10 @@ return function(Context, Players: { Players })
 	local Players = Players or { Context.Executor }
 
 	for _, Player in pairs(Players) do
-		CreateExplosionSignal(Player)
+		local ExplosionSignal = CreateExplosionSignal(Player)
+
+		Player.CharacterAdded:Once(function()
+			 ExplosionSignal:Destroy()
+		end)
 	end
 end
